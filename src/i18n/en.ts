@@ -12,9 +12,9 @@ export const en: TranslationKeys = {
   // Authentication & Login
   auth: {
     welcome_title: 'Квест',
-    welcome_subtitle: 'Весёлые вопросы и задания',
-    welcome_survey: 'Небольшой опрос для вашей второй половинки',
-    play_with_title: 'Играйте с кем захотите',
+    welcome_subtitle: 'Весёлые задания',
+    welcome_survey: 'Небольшой опрос для любимых',
+    play_with_title: 'Играйте хоть с кем',
     audience_lover: 'Любимый человек',
     audience_spouse: 'Супруг или супруга',
     audience_friend: 'Друг',
