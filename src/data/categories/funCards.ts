@@ -75,7 +75,7 @@ function generateFunCards(): BilingualCard[] {
   
   // Generate 125 dare cards
   for (let i = 0; i < 125; i++) {
-    const template = FUN_DARE_TEMPLATES[i % FUN_DARE_TARE_TEMPLATES.length];
+    const template = FUN_DARE_TEMPLATES[i % FUN_DARE_TEMPLATES.length];
     const variant = Math.floor(i / FUN_DARE_TEMPLATES.length);
     
     cards.push({
