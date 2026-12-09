@@ -11,7 +11,7 @@ export const en: TranslationKeys = {
 
   // Authentication & Login
   auth: {
-    welcome_title: 'VibeQuest',
+    welcome_title: 'Квест',
     welcome_subtitle: 'Весёлые вопросы и задания',
     welcome_survey: 'Небольшой опрос для вашей второй половинки',
     play_with_title: 'Играйте с кем захотите',
