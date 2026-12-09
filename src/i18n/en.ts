@@ -3,7 +3,7 @@
 
 import { TranslationKeys } from './tr';
 
-export const ru: TranslationKeys = {
+export const en: TranslationKeys = {
   // Navigation
   navigation: {
     back: 'На главную',
