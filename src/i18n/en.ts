@@ -1,5 +1,5 @@
 
-// src/i18n/en.ts - Russian Translations
+// src/i18n/ru.ts - Russian Translations
 
 import { TranslationKeys } from './tr';
 
