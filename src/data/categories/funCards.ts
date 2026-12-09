@@ -1,3 +1,4 @@
+
 // FUN Category Cards - 500 Bilingual Couple Cards
 // Distribution: 125 truth, 125 dare, 125 question, 125 challenge
 
@@ -5,43 +6,43 @@ import { BilingualCard } from '../cardTypes';
 
 // Card templates for programmatic generation
 const FUN_TRUTH_TEMPLATES = [
-  { tr: { t: "Gizli Atıştırmalık", d: "Gizlice sevdiğin en garip atıştırmalık kombinasyonu nedir?" }, en: { t: "Secret Snack", d: "What is your weirdest snack combination that you secretly enjoy?" }, i: 1 },
-  { tr: { t: "Utanç Verici Şarkı", d: "Hala dinlemeyi sevdiğin en utanç verici şarkın hangisi?" }, en: { t: "Guilty Pleasure Song", d: "What is your most embarrassing song that you still love?" }, i: 1 },
-  { tr: { t: "Çocukluk Korkusu", d: "Çocukken korktuğun ama şimdi komik bulduğun bir şey?" }, en: { t: "Childhood Fear", d: "What scared you as a child but seems funny now?" }, i: 1 },
-  { tr: { t: "Süper Güç", d: "Bir gün için sahip olmak istediğin en saçma süper güç?" }, en: { t: "Silly Superpower", d: "What silly superpower would you want for a day?" }, i: 1 },
-  { tr: { t: "Garip Yetenek", d: "Kimsenin bilmediği garip bir yeteneğin var mı?" }, en: { t: "Weird Talent", d: "Do you have a weird talent nobody knows about?" }, i: 1 },
-  { tr: { t: "Çizgi Film Karakteri", d: "Hangi çizgi film karakterine en çok benziyorsun?" }, en: { t: "Cartoon Character", d: "Which cartoon character are you most like?" }, i: 1 },
-  { tr: { t: "Dans Stili", d: "Kimse bakmadığında nasıl dans edersin?" }, en: { t: "Dance Style", d: "How do you dance when nobody's watching?" }, i: 1 },
-  { tr: { t: "Komik İsim", d: "Evcil hayvanına vereceğin en komik isim ne olurdu?" }, en: { t: "Funny Pet Name", d: "What's the funniest name you'd give to a pet?" }, i: 1 },
-  { tr: { t: "Gizli Hobi", d: "Kimseyle paylaşmadığın gizli bir hobinin var mı?" }, en: { t: "Secret Hobby", d: "Do you have a secret hobby you haven't shared?" }, i: 1 },
-  { tr: { t: "Komik Kaza", d: "Başına gelen en komik kaza neydi?" }, en: { t: "Funny Accident", d: "What's the funniest accident that happened to you?" }, i: 1 },
+  { tr: { t: "Gizli Atıştırmalık", d: "Gizlice sevdiğin en garip atıştırmalık kombinasyonu nedir?" }, en: { t: "Тайный перекус", d: "Какая самая странная комбинация продуктов тебе тайно нравится?" }, i: 1 },
+  { tr: { t: "Utanç Verici Şarkı", d: "Hala dinlemeyi sevdiğin en utanç verici şarkın hangisi?" }, en: { t: "Стыдное удовольствие", d: "Какую песню, которую ты до сих пор любишь, тебе немного стыдно слушать?" }, i: 1 },
+  { tr: { t: "Çocukluk Korkusu", d: "Çocukken korktuğun ama şimdi komik bulduğun bir şey?" }, en: { t: "Детский страх", d: "Чего ты боялся в детстве, а сейчас это кажется смешным?" }, i: 1 },
+  { tr: { t: "Süper Güç", d: "Bir gün için sahip olmak istediğin en saçma süper güç?" }, en: { t: "Нелепая суперспособность", d: "Какой нелепой суперспособностью ты хотел бы обладать один день?" }, i: 1 },
+  { tr: { t: "Garip Yetenek", d: "Kimsenin bilmediği garip bir yeteneğin var mı?" }, en: { t: "Странный талант", d: "Есть ли у тебя необычный талант, о котором никто не знает?" }, i: 1 },
+  { tr: { t: "Çizgi Film Karakteri", d: "Hangi çizgi film karakterine en çok benziyorsun?" }, en: { t: "Персонаж мультфильма", d: "На какого мультяшного персонажа ты больше всего похож?" }, i: 1 },
+  { tr: { t: "Dans Stili", d: "Kimse bakmadığında nasıl dans edersin?" }, en: { t: "Танцы без зрителей", d: "Как ты танцуешь, когда никто не видит?" }, i: 1 },
+  { tr: { t: "Komik İsim", d: "Evcil hayvanına vereceğin en komik isim ne olurdu?" }, en: { t: "Смешная кличка", d: "Как бы ты смешнее всего назвал домашнего питомца?" }, i: 1 },
+  { tr: { t: "Gizli Hobi", d: "Kimseyle paylaşmadığın gizli bir hobinin var mı?" }, en: { t: "Тайное увлечение", d: "Есть ли у тебя увлечение, о котором ты никому не рассказывал?" }, i: 1 },
+  { tr: { t: "Komik Kaza", d: "Başına gelen en komik kaza neydi?" }, en: { t: "Забавное происшествие", d: "Какое самое смешное происшествие случалось с тобой?" }, i: 1 },
   // Add more truth templates...
 ];
 
 const FUN_DARE_TEMPLATES = [
-  { tr: { t: "Emoji Hikayesi", d: "İlişkimizin hikayesini sadece emoji kullanarak anlat." }, en: { t: "Emoji Story", d: "Tell our relationship story using only emojis." }, i: 1 },
-  { tr: { t: "Komik Yüz", d: "30 saniye boyunca en komik yüz ifadeni yap." }, en: { t: "Funny Face", d: "Make your funniest face for 30 seconds." }, i: 1 },
-  { tr: { t: "Şarkı Söyle", d: "En sevdiğim şarkıyı komik bir sesle söyle." }, en: { t: "Sing a Song", d: "Sing my favorite song in a funny voice." }, i: 1 },
-  { tr: { t: "Dans Gösterisi", d: "Favori şarkına 1 dakika boyunca çılgınca dans et." }, en: { t: "Dance Show", d: "Dance crazily to your favorite song for 1 minute." }, i: 2 },
-  { tr: { t: "Taklit", d: "Bir ünlüyü taklit et, ben tahmin edeyim." }, en: { t: "Impression", d: "Do an impression of a celebrity and I'll guess." }, i: 1 },
+  { tr: { t: "Emoji Hikayesi", d: "İlişkimizin hikayesini sadece emoji kullanarak anlat." }, en: { t: "История в эмодзи", d: "Расскажи историю наших отношений, используя только эмодзи." }, i: 1 },
+  { tr: { t: "Komik Yüz", d: "30 saniye boyunca en komik yüz ifadeni yap." }, en: { t: "Смешная гримаса", d: "Корчи самую смешную рожицу в течение 30 секунд." }, i: 1 },
+  { tr: { t: "Şarkı Söyle", d: "En sevdiğim şarkıyı komik bir sesle söyle." }, en: { t: "Спой песню", d: "Спой мою любимую песню смешным голосом." }, i: 1 },
+  { tr: { t: "Dans Gösterisi", d: "Favori şarkına 1 dakika boyunca çılgınca dans et." }, en: { t: "Танцевальный номер", d: "Безумно танцуй под свою любимую песню в течение 1 минуты." }, i: 2 },
+  { tr: { t: "Taklit", d: "Bir ünlüyü taklit et, ben tahmin edeyim." }, en: { t: "Пародия", d: "Изобрази знаменитость, а я попробую угадать, кто это." }, i: 1 },
   // Add more dare templates...
 ];
 
 const FUN_QUESTION_TEMPLATES = [
-  { tr: { t: "Çizgi Film Çifti", d: "Bir çizgi film çifti olsaydık, hangi dizide olurduk?" }, en: { t: "Cartoon Couple", d: "If we were a cartoon couple, which show would we be in?" }, i: 1 },
-  { tr: { t: "Saçma Süper Güç", d: "Bana verebileceğin en saçma süper güç ne olurdu?" }, en: { t: "Silly Superpower Gift", d: "What silly superpower would you give me?" }, i: 1 },
-  { tr: { t: "Zombi Kıyameti", d: "Zombi kıyametinde ilk yapacağın şey ne olurdu?" }, en: { t: "Zombie Apocalypse", d: "What's the first thing you'd do in a zombie apocalypse?" }, i: 1 },
-  { tr: { t: "Zaman Makinesi", d: "Bir zaman makinen olsa, hangi döneme giderdin?" }, en: { t: "Time Machine", d: "If you had a time machine, which era would you visit?" }, i: 1 },
-  { tr: { t: "Şöhret Nedeni", d: "Garip bir şeyle ünlü olsaydın, bu ne olurdu?" }, en: { t: "Famous For", d: "If you became famous for something weird, what would it be?" }, i: 1 },
+  { tr: { t: "Çizgi Film Çifti", d: "Bir çizgi film çifti olsaydık, hangi dizide olurduk?" }, en: { t: "Мультяшная пара", d: "Если бы мы были парой из мультфильма, в каком мультсериале мы бы оказались?" }, i: 1 },
+  { tr: { t: "Saçma Süper Güç", d: "Bana verebileceğin en saçma süper güç ne olurdu?" }, en: { t: "Нелепая суперсила", d: "Какую самую нелепую суперспособность ты бы мне подарил?" }, i: 1 },
+  { tr: { t: "Zombi Kıyameti", d: "Zombi kıyametinde ilk yapacağın şey ne olurdu?" }, en: { t: "Зомби-апокалипсис", d: "Что бы ты сделал в первую очередь во время зомби-апокалипсиса?" }, i: 1 },
+  { tr: { t: "Zaman Makinesi", d: "Bir zaman makinen olsa, hangi döneme giderdin?" }, en: { t: "Машина времени", d: "Если бы у тебя была машина времени, в какую эпоху ты бы отправился?" }, i: 1 },
+  { tr: { t: "Şöhret Nedeni", d: "Garip bir şeyle ünlü olsaydın, bu ne olurdu?" }, en: { t: "Чем прославиться", d: "Если бы ты прославился благодаря чему-то странному, что бы это было?" }, i: 1 },
   // Add more question templates...
 ];
 
 const FUN_CHALLENGE_TEMPLATES = [
-  { tr: { t: "Gülme Kilidi", d: "Eşini 30 saniyede dokunmadan güldürmeye çalış." }, en: { t: "Laugh Lock", d: "Try to make your partner laugh in 30 seconds without touching." }, i: 2 },
-  { tr: { t: "Bakışma Yarışması", d: "Gözlerinin içine bakarak gülmeden 1 dakika dayan." }, en: { t: "Staring Contest", d: "Stare into each other's eyes for 1 minute without laughing." }, i: 2 },
-  { tr: { t: "Hızlı Soru", d: "Eşine 10 hızlı soru sor, 5 saniyede cevap vermeli." }, en: { t: "Rapid Fire", d: "Ask your partner 10 quick questions, they must answer in 5 seconds." }, i: 1 },
-  { tr: { t: "Dondurma Yarışı", d: "Kaşık kullanmadan bir kaşık dondurma ye." }, en: { t: "Ice Cream Race", d: "Eat a spoonful of ice cream without using a spoon." }, i: 2 },
-  { tr: { t: "Kelime Oyunu", d: "30 saniyede bana benzeyen 10 kelime söyle." }, en: { t: "Word Game", d: "Say 10 words that describe me in 30 seconds." }, i: 1 },
+  { tr: { t: "Gülme Kilidi", d: "Eşini 30 saniyede dokunmadan güldürmeye çalış." }, en: { t: "Рассмеши без прикосновений", d: "Попробуй рассмешить партнёра за 30 секунд, не прикасаясь к нему." }, i: 2 },
+  { tr: { t: "Bakışma Yarışması", d: "Gözlerinin içine bakarak gülmeden 1 dakika dayan." }, en: { t: "Кто первый засмеётся", d: "Смотри партнёру в глаза целую минуту, стараясь не рассмеяться." }, i: 2 },
+  { tr: { t: "Hızlı Soru", d: "Eşine 10 hızlı soru sor, 5 saniyede cevap vermeli." }, en: { t: "Быстрые вопросы", d: "Задай партнёру 10 коротких вопросов — на каждый нужно ответить за 5 секунд." }, i: 1 },
+  { tr: { t: "Dondurma Yarışı", d: "Kaşık kullanmadan bir kaşık dondurma ye." }, en: { t: "Ложка не нужна", d: "Съешь порцию мороженого, не пользуясь ложкой." }, i: 2 },
+  { tr: { t: "Kelime Oyunu", d: "30 saniyede bana benzeyen 10 kelime söyle." }, en: { t: "Десять слов", d: "За 30 секунд назови 10 слов, которые описывают меня." }, i: 1 },
   // Add more challenge templates...
 ];
 
@@ -74,7 +75,7 @@ function generateFunCards(): BilingualCard[] {
   
   // Generate 125 dare cards
   for (let i = 0; i < 125; i++) {
-    const template = FUN_DARE_TEMPLATES[i % FUN_DARE_TEMPLATES.length];
+    const template = FUN_DARE_TEMPLATES[i % FUN_DARE_TARE_TEMPLATES.length];
     const variant = Math.floor(i / FUN_DARE_TEMPLATES.length);
     
     cards.push({
